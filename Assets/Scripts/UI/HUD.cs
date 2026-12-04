@@ -59,13 +59,13 @@ public class HUD : MonoBehaviour
 
     public void OnInteract()
     {
-        // Debug.Log("INTERACT HUD ON");
+        Debug.Log("INTERACT HUD ON");
         // gameObject.SetActive(true);
         interactText.SetActive(true);
     }
     public void OnInteractEnd()
     {
-        // Debug.Log("INTERACT HUD OFF");
+        Debug.Log("INTERACT HUD OFF");
         // gameObject.SetActive(false);
         interactText.SetActive(false);
     }
