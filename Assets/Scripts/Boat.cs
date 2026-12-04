@@ -173,9 +173,14 @@ public class Boat : MonoBehaviour
             Transform npcTransform = NPC.transform;
             if (npcSlot != null)
             {
+                //Disabling colliders to fix boat sinking
+                    // NPC.GetComponent<NavMeshAgent>().enabled = false;
+                    NPC.GetComponent<CapsuleCollider>().enabled = false;
+                
                 npcTransform.SetParent(npcSlot, false);
                 npcTransform.localPosition = Vector3.zero;
                 npcTransform.localRotation = Quaternion.identity;
+                
                 NPCOnBoat = true;
                 Debug.Log("NPC Mounted!!");
             }

@@ -40985,7 +40985,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3930953231278106589, guid: f89a04a90211f404380d93161989d286, type: 3}
       propertyPath: m_Mass
-      value: 0.0000001
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 5006168309535726066, guid: f89a04a90211f404380d93161989d286, type: 3}
       propertyPath: m_Height
