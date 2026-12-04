@@ -11,7 +11,7 @@ public class ObjectGrabbable : MonoBehaviour
     private bool playerInteractable=false;
     [SerializeField] private HUD hud;
     public HUD Hud => hud;
-
+    private bool isGrabbed = false;
     private void Awake()
     {   
         //grab the rigidbody reference
@@ -34,6 +34,7 @@ public class ObjectGrabbable : MonoBehaviour
         {
             Physics.IgnoreCollision(objectCollider, playerCollider, true);
         }
+        isGrabbed = true;
         hud.OnInteractEnd();
     }
 
@@ -43,7 +44,8 @@ public class ObjectGrabbable : MonoBehaviour
         {
             Physics.IgnoreCollision(objectCollider, playerCollider, false);
         }
-
+        
+        isGrabbed = false;
         this.objectHoldPointTransform = null;
         objectRigidbody.useGravity = true;
     }
@@ -70,7 +72,7 @@ public class ObjectGrabbable : MonoBehaviour
             //playerInteractable = true;
             return;
         }
-        if (other.CompareTag("Player"))
+        if (other.CompareTag("Player") && !isGrabbed)
         {
             Debug.Log("GRABBABLE ENTER");
             playerInteractable = true;
