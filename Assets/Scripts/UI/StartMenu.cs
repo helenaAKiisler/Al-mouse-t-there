@@ -17,6 +17,7 @@ public class StartMenu : MonoBehaviour
 
     public void OnStart()
     {
+        Time.timeScale = 1;
         SceneManager.LoadScene(1);
     }
 

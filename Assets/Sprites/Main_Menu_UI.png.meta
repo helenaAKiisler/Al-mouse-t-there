@@ -1,0 +1,320 @@
+fileFormatVersion: 2
+guid: f27921dd748f5994b92bb583ced801c4
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4118268068890610628
+    second: Main_Menu_UI_0
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 0
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Main_Menu_UI_0
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 1623
+        width: 2426
+        height: 401
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cb0f083df6072930800000000000000
+      internalID: 4118268068890610628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Main_Menu_UI_10
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 1075
+        width: 1350
+        height: 405
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8e11aacfca005544085679575de037cd
+      internalID: -2013410991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Main_Menu_UI_15
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 664
+        width: 1080
+        height: 273
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 857cc187cdbbcdf449678e4b8814440a
+      internalID: 1203218504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Main_Menu_UI_23
+      rect:
+        serializedVersion: 2
+        x: 1625
+        y: 674
+        width: 1072
+        height: 272
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 253f2e517f4a9a44ab4cc7455393e1f0
+      internalID: -679009902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Main_Menu_UI_31
+      rect:
+        serializedVersion: 2
+        x: 1058
+        y: 663
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0f7e628161867054dbf3addaca05f9bc
+      internalID: -1786760677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Main_Menu_UI_35
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 273
+        width: 1076
+        height: 270
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ddddbbff3ce46fa428729d58b3ee9fb5
+      internalID: 1495644107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Main_Menu_UI_41
+      rect:
+        serializedVersion: 2
+        x: 1617
+        y: 267
+        width: 1087
+        height: 274
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 689fcf5243798ea41ae02dfcb916a7af
+      internalID: 1541353708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: b868a9b02133f76488ca410a654bb324
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Main_Menu_UI_0: 4118268068890610628
+      Main_Menu_UI_1: -1659209
+      Main_Menu_UI_10: -2013410991
+      Main_Menu_UI_11: -334691613
+      Main_Menu_UI_12: 1095595560
+      Main_Menu_UI_13: 1732809259
+      Main_Menu_UI_14: -429942893
+      Main_Menu_UI_15: 1203218504
+      Main_Menu_UI_16: -1305379140
+      Main_Menu_UI_17: 1944904440
+      Main_Menu_UI_18: 164233302
+      Main_Menu_UI_19: -654291532
+      Main_Menu_UI_2: -1038814311
+      Main_Menu_UI_20: 1333426470
+      Main_Menu_UI_21: -860013478
+      Main_Menu_UI_22: 579646173
+      Main_Menu_UI_23: -679009902
+      Main_Menu_UI_24: -833258537
+      Main_Menu_UI_25: 1229456891
+      Main_Menu_UI_26: 1914267573
+      Main_Menu_UI_27: -703932641
+      Main_Menu_UI_28: -489355299
+      Main_Menu_UI_29: -7158338
+      Main_Menu_UI_3: 206063769
+      Main_Menu_UI_30: -1058096698
+      Main_Menu_UI_31: -1786760677
+      Main_Menu_UI_32: 140296760
+      Main_Menu_UI_33: -429650133
+      Main_Menu_UI_34: -861767245
+      Main_Menu_UI_35: 1495644107
+      Main_Menu_UI_36: -452835019
+      Main_Menu_UI_37: -225794831
+      Main_Menu_UI_38: -151121145
+      Main_Menu_UI_39: -719525395
+      Main_Menu_UI_4: -250957803
+      Main_Menu_UI_40: 796556647
+      Main_Menu_UI_41: 1541353708
+      Main_Menu_UI_42: 542604238
+      Main_Menu_UI_43: 289064683
+      Main_Menu_UI_5: 1590376360
+      Main_Menu_UI_6: -1780143219
+      Main_Menu_UI_7: 231963456
+      Main_Menu_UI_8: -1757764861
+      Main_Menu_UI_9: -2040891274
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
