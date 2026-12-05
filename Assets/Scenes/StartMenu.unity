@@ -509,8 +509,13 @@ PrefabInstance:
       propertyPath: m_Name
       value: Menu
       objectReference: {fileID: 0}
+    - target: {fileID: 5605433888352556677, guid: d71e6319dbab1b447b1dddfac2fb0c2f, type: 3}
+      propertyPath: m_text
+      value: 
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
-    m_RemovedGameObjects: []
+    m_RemovedGameObjects:
+    - {fileID: 3551016227750082187, guid: d71e6319dbab1b447b1dddfac2fb0c2f, type: 3}
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: d71e6319dbab1b447b1dddfac2fb0c2f, type: 3}
