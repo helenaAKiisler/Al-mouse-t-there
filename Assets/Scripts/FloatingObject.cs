@@ -4,6 +4,8 @@ using UnityEngine;
 
 public class FloatingObject : MonoBehaviour
 {
+    public Transform[] floaters;
+    
     public float underWaterDrag = 3f;
 
     public float underWaterAngularDrag = 1f;
@@ -20,6 +22,8 @@ public class FloatingObject : MonoBehaviour
     
     Rigidbody m_Rigidbody;
     
+    int floatersUnderWater;
+    
     bool underwater;
     
     // Start is called once before the first execution of Update after the MonoBehaviour is created
@@ -34,22 +38,26 @@ public class FloatingObject : MonoBehaviour
     
     void FixedUpdate()
     {
-        waterHeight = WaterReference.transform.position.y;
-        float difference = transform.position.y - waterHeight;
-
-        if (difference < 0)
+        floatersUnderWater = 0;
+        for (int i = 0; i < floaters.Length; i++)
         {
-            m_Rigidbody.AddForceAtPosition(Vector3.up * floatingPower * Mathf.Abs(difference), transform.position, ForceMode.Force);
-            if (!underwater)
+            waterHeight = WaterReference.transform.position.y;
+            float difference = floaters[i].position.y - waterHeight;
+
+            if (difference < 0)
             {
-                underwater = true;
-                SwitchState(true);
+                m_Rigidbody.AddForceAtPosition(Vector3.up * floatingPower * Mathf.Abs(difference), floaters[i].position, ForceMode.Force);
+                floatersUnderWater++;
+                if (!underwater)
+                {
+                    underwater = true;
+                    SwitchState(true);
+                }
             }
+
         }
 
-        
-
-        else if (underwater)
+        if (underwater && floatersUnderWater == 0)
         {
             underwater = false;
             SwitchState(false);

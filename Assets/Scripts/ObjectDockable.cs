@@ -51,6 +51,8 @@ public class ObjectDockable : MonoBehaviour
         print("reached");
         Boat boatComponent = boat.GetComponent<Boat>();
         print(boatComponent);
+        Rigidbody rb = boat.GetComponent<Rigidbody>();
+        if (rb != null) rb.isKinematic = false;
         boat.SetParent(null, true);
         HasBoat = false;
         return boatComponent;
@@ -64,6 +66,8 @@ public class ObjectDockable : MonoBehaviour
         {
             print("Problem");
         }
+        Rigidbody rb = boat.GetComponent<Rigidbody>();
+        if (rb != null) rb.isKinematic = true;
         boat.SetParent(boatLocation, true);
         boat.localPosition = Vector3.zero;
         boat.localRotation = Quaternion.identity;
