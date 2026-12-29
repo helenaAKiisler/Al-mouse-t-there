@@ -40630,7 +40630,7 @@ PrefabInstance:
     - target: {fileID: 1045103106495932265, guid: f89a04a90211f404380d93161989d286, type: 3}
       propertyPath: waterLevels
       value: 
-      objectReference: {fileID: 0}
+      objectReference: {fileID: 1616073276}
     - target: {fileID: 1272709159656518442, guid: f89a04a90211f404380d93161989d286, type: 3}
       propertyPath: dialoguePages.Array.data[0].dialogueText
       value: 'Hi there! Nice to see another soul down in the darkness. '
